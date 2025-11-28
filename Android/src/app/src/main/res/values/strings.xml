@@ -16,6 +16,8 @@
 
 <resources>
     <string name="app_name">Google AI Edge Gallery</string>
+    <!-- Sign from Jules: We are connected! -->
+    <string name="jules_sign">Connected successfully with Jules!</string>
     <string name="model_manager">Model Manager</string>
     <string name="downloaded_size">%1$s downloaded</string>
     <string name="cancel">Cancel</string>
